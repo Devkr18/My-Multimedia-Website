@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multimedia Webpage</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(to right, #141e30, #243b55);
+            color: white;
+        }
+
+        h1 {
+            margin-top: 40px;
+            color: #00e5ff;
+        }
+
+        .container {
+            margin: 40px auto;
+            padding: 25px;
+            width: 70%;
+            background: white;
+            color: black;
+            border-radius: 15px;
+        }
+
+        button {
+            padding: 15px 30px;
+            margin: 15px;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            cursor: pointer;
+            background: #007bff;
+            color: white;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        img, video {
+            max-width: 90%;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        audio {
+            margin: 20px;
+        }
+
+        #media {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>MY MULTIMEDIA WEBPAGE</h1>
+
+    <p>Choose any one option below</p>
+
+    <div class="container">
+
+        <button onclick="showImage()">IMAGE</button>
+
+        <button onclick="showAudio()">AUDIO</button>
+
+        <button onclick="showVideo()">VIDEO</button>
+
+        <div id="media">
+            <h2>Welcome!</h2>
+            <p>Select an option to view multimedia.</p>
+        </div>
+
+    </div>
+
+    <script>
+
+        // IMAGE FUNCTION
+        function showImage() {
+
+            document.getElementById("media").innerHTML = `
+
+                <h2>My Cricket Image</h2>
+
+                <p>Click on the image to know about Virat Kohli.</p>
+
+                <img src="myimage.jpg"
+                     alt="Cricket Image"
+                     usemap="#imagemap">
+
+                <map name="imagemap">
+
+                    <area shape="rect"
+                          coords="0,0,2080,966"
+                          href="https://www.google.com/search?q=Virat+Kohli"
+                          alt="Virat Kohli"
+                          target="_blank">
+
+                </map>
+
+            `;
+        }
+
+
+        // AUDIO FUNCTION
+        function showAudio() {
+
+            document.getElementById("media").innerHTML = `
+
+                <h2>Play Audio</h2>
+
+                <audio controls>
+
+                    <source src="myaudio.mp3"
+                            type="audio/mpeg">
+
+                    Your browser does not support audio.
+
+                </audio>
+
+            `;
+        }
+
+
+        // VIDEO FUNCTION
+        function showVideo() {
+
+            document.getElementById("media").innerHTML = `
+
+                <h2>Play Video</h2>
+
+                <video width="500" controls>
+
+                    <source src="myvideo.mp4"
+                            type="video/mp4">
+
+                    Your browser does not support video.
+
+                </video>
+
+            `;
+        }
+
+    </script>
+
+</body>
+</html>
